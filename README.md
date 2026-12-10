@@ -1,2 +1,1 @@
-# quantum-lattice
-Quantum Lattice — Interactive 3D exploration of entanglement networks and quantum state geometries.
+# Quantum Lattice\n\nInteractive 3D exploration of entanglement networks and quantum state geometries.\n\n**Tech:** Three.js · Bloom · Procedural lattice\n\nVadym Rogynskyi · 2026
